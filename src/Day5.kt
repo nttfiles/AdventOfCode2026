@@ -45,9 +45,6 @@ internal class Button(label: String) {
         label.contains("->") -> { r: Int ->
             r.toString().replace(label.substringBefore("->"), label.substringAfter("->")).toInt()
         }
-        label.contains("*") -> { r: Int ->
-            r * label.substringAfter("*").toInt()
-        }
         label == "oct" -> { r ->
             r.toBase(8)
         }
